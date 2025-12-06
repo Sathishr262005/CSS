@@ -1,0 +1,22 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+header{
+    background-color: beige;
+
+    height: 100%;
+    width: 90vw;
+}
+.outer{
+    height: 300px;
+    width: 600px;
+    background-color: blue;
+
+}
+.outer>.inner{
+    height: 100%;
+    width: 50%;
+    background-color: red;
+}

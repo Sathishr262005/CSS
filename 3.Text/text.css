@@ -1,0 +1,28 @@
+header{
+    background-color:antiquewhite;
+    color:darkmagenta;
+}
+h1{
+    background-color: azure;
+    text-align: center;
+    text-shadow: 3px 2px 3px black;
+    color: darkred;
+}
+.para{
+    color: blue;
+    text-align: center; 
+    text-transform: capitalize;
+    text-shadow: 2px 3px 2px black;
+    text-size-adjust: 200px;
+}
+h1,.para{
+    font-style: italic;
+    background-color: cyan;
+}
+
+#h2{
+    text-align: center;
+}
+#topic{
+    background-color: brown;
+}

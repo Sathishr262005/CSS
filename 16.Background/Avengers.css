@@ -1,0 +1,37 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.box{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-attachment: fixed;
+
+}
+#box1{
+    background-image: url("https://images.hdqwalls.com/download/iron-man-marvel-armored-hero-6s-2560x1080.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+#box2{
+     background-image: url("https://tse4.mm.bing.net/th/id/OIP.gfF5fVnwnQ-siDEpO6QxYAHaEK?cb=12&rs=1&pid=ImgDetMain&o=7&rm=3");
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+#box3{
+     background-image: url("https://tse3.mm.bing.net/th/id/OIP.XvIzVa69P6qolazuIMBClgHaEK?cb=12&w=3840&h=2160&rs=1&pid=ImgDetMain&o=7&rm=3");
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+#box4{
+     background-image: url("https://static1.srcdn.com/wordpress/wp-content/uploads/2021/12/spider-man-best.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+h1{
+    text-transform: uppercase;
+    font-weight: bold;
+}

@@ -1,0 +1,90 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.all{
+    height: 80vh;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+}
+header{
+    padding: 8px;
+    background-color: white;
+    display: flex;
+    justify-content: space-between;
+}
+header>.h2>ul{
+    display: flex;
+    gap: 30px;
+    font-weight: bold;
+}
+header>.h2>ul>li{
+    display: block;
+    text-decoration: none;
+}
+header>.h3>button{
+    background-color: black;
+    color: white;
+    width: 80px;
+    height: 25px;
+    text-transform: uppercase;
+    font-family: 'Times New Roman', Times, serif;
+    border: none;
+    border-radius: 10px;
+}
+header>.h3>button:hover{
+    background-color: blue;
+    color: white;
+}
+.outer{
+    display: flex;
+}
+.outer>.left{
+    padding: 80px;
+    flex-basis: 50%;
+}
+.outer>.left>h1{
+    letter-spacing: 1.1px;
+    word-spacing: 7px;
+    margin-bottom: 20px;
+    font-family: 'Times New Roman', Times, serif;
+}
+.outer>.left>p{
+    letter-spacing: 0.8px;
+    word-spacing: 5px;
+    text-align: justify;
+    margin-bottom: 50px;
+}
+.outer>.left>#w1{
+
+}
+.outer>.left>.w1{
+    height: 30px;
+    width: 200px;
+    background-color: white;
+    border: 2px black solid;
+    border-radius: 10px;
+    padding: 10px;
+    box-shadow: 0px 4px 6px black ;
+}
+.outer>.left>button{
+    width: 100px;
+    height: 30px;
+    background-color: blue;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0px 4px 6px black;
+}
+.outer>.left>button:hover{
+    background-color: black;
+    color: white;
+}
+.outer>.right{
+    flex-basis: 50%;
+    background: url("https://i.pinimg.com/736x/d3/be/ed/d3beede65815992d5ab28334f1a3551b.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+}

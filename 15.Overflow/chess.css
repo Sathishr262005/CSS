@@ -1,0 +1,43 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.outer{
+    height: 100vh;
+    background-color: cornsilk;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.inner{
+    height: 401px;
+    width: 400px;
+    border: 1px black solid;
+}
+.row1{
+    display: flex;  
+}
+.row1>.w{
+    height: 50px;
+    width: 50px;
+    background-color: white;
+}
+.row1>.b{
+    height: 50px;
+    width: 50px;
+    background-color: black;
+}
+.row2{
+    display: flex;   
+}
+.row2>.w{
+    height: 50px;
+    width: 50px;
+    background-color: black;
+}
+.row2>.b{
+    height: 50px;
+    width: 50px;
+    background-color: white;
+}

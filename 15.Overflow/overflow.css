@@ -1,0 +1,39 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+.outer{
+    height: 100vh;
+    background-color: antiquewhite;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.outer>.inner{
+    width: 300px;
+    height: 350px;
+    background-color: gray;
+    padding: 15px;
+    box-shadow: 0px 4px 5px;
+    border-radius: 15px;
+
+
+    overflow: auto;
+    cursor: pointer;
+}
+.inner>h2{
+    text-transform: uppercase;
+    letter-spacing: 1.2px;
+    margin-bottom: 10px;
+    text-align: center;
+}
+.inner>p{
+    font-size: 18px;
+}
+
+::-webkit-scrollbar{
+    display: none;
+    
+}

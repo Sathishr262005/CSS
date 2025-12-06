@@ -1,0 +1,79 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.outer{
+    height: 100vh;
+
+    display: flex;
+    background-color: rgb(45, 188, 245);
+}
+.outer>.left{
+    flex-basis: 50%;
+    background-image: url("https://image.lexica.art/full_webp/2089cb56-8592-4935-861f-fcad32172fd1");
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-bottom-right-radius: 50px;
+    border-top-right-radius: 50px;
+}
+.outer>.right{
+    flex-basis: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.right>form{
+    border: none;
+    border-radius: 20px;
+    padding: 20px;
+    height: 350px;
+    width: 320px;
+    background-color:white;
+    
+}
+form>h1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+form>label{
+    display: block;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    font-weight: bold;
+    text-transform: uppercase;
+    
+}
+form>input{
+    display: block;
+    width: 100%;
+    padding: 8px;
+    border-radius: 8px;
+    background-color: #ccc;
+    border: none;
+    
+}
+form>button{
+    padding: 8px;
+    margin-top: 20px;
+    width: 100%;
+    background-color: blue;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+.bottom{
+    display: flex;
+    justify-content: space-between;
+}
+.bottom>a{
+    font-size: 18px;
+    font-weight: bold;
+    text-decoration: none;
+    color: black;
+}

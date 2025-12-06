@@ -1,0 +1,63 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.outer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient(red,orange,yellow,lightgreen,white);
+}
+.outer>.inner{
+    height: 500px;
+    width: 800px;
+    background-color: white;
+    position: relative;
+}
+.outer>.inner>.box1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100px;
+    width: 100px;
+    background-color: red;
+    position: absolute;
+    right: 0px;
+}
+.outer>.inner>.box2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100px;
+    width: 100px;
+    background-color: orange;
+    position: absolute;
+    bottom: 0px;
+    right: 0px;
+}
+.outer>.inner>.box3{
+    height: 100px;
+    width: 100px;
+    background-color: yellow;
+    position: absolute;
+    bottom: 0px;
+}
+.outer>.inner>.box4{
+    height: 100px;
+    width: 100px;
+    background-color: lightgreen;
+    position: absolute;
+    left: 0px;
+}
+.outer>.inner>.box5{
+    height: 100px;
+    width: 100px;
+    background-color: yellowgreen;
+    position:absolute;
+    left: 50%;   
+    bottom: 50%;
+
+    transform: translate(-50%,50%);
+}

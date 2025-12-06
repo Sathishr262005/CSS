@@ -1,0 +1,80 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.top{
+    background-color: bisque;
+    height: 100%;
+}
+main{
+    padding: 100px;
+    height: 100vh;
+}
+main>section{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+form{
+    box-shadow: 0px 4px 10px black;
+    height: 400px;
+    width: 300px;
+    padding: 20px;
+    border: 2px rgb(164, 155, 155);
+    border-style: solid;
+    border-radius: 15px;
+    background-color: white;
+}
+p{
+    font-weight: bold;
+    font-family: 'Times New Roman', Times, serif;
+    font-style: italic;
+    margin-top: 5px;
+    margin-bottom: 6px;
+}
+label{
+    text-transform: capitalize;
+    font-weight: bold;
+    font-size: 20px;
+    
+}
+input{
+    display: block;
+    align-items: center;
+    border-radius: 8px;
+    padding: 8px;
+    width: 100%;
+    border: 2px solid gray;
+}
+button{
+    background-color: brown;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    width: 100%;
+    text-transform: uppercase;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 8px; 
+}
+.sign{
+    margin-top: 10px;
+    display: flex;
+    justify-content: space-between;
+}
+.log{
+    color: white;
+    font-family: 'Times New Roman', Times, serif;
+}
+a{
+    text-decoration: none;
+}
+.A1{
+    color: black;
+}
+.A2{
+    color: darkblue;
+}

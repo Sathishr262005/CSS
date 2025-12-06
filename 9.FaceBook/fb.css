@@ -1,0 +1,67 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+main{
+    height: 100vh;
+    background-color: whitesmoke;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+main>section{
+    width: 20%;
+    height: 60%;
+    
+}
+main>section>#top{  
+    display: flex;
+    justify-content: center;
+    
+}
+main>section>#top>img{
+    width: 50%;
+
+}
+main>section>#bottom{
+    background-color: white;
+    border-radius: 6px;
+    padding: 20px 10px;
+}
+main>section>#bottom>form>h4{
+    text-align: center
+}
+main>section>#bottom>form>input{
+    width: 100%;
+    height: 40%;
+    padding: 10px;
+    border-radius: 5px;
+    margin-top: 12px;
+    border: 2px solid oklab(42.807% 0.01018 0.00318 / 0.185);
+}
+main>section>#bottom>form>button{
+    width: 100%;
+    height: 40%;
+    padding: 7px;
+    border-radius: 5px;
+    margin-top: 12px;
+    background-color: blue;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+
+}
+.cont{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+.cont>a{
+    margin-top: 5px;
+    text-decoration: none;
+    color:blue ;
+    font-size: 10px;
+    
+}

@@ -1,0 +1,25 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.outer{
+    height: 100vh;
+
+    background-color: coral;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.outer>.inner{
+    height: 400px;
+    width: 700px;
+    background-color: white;
+    box-shadow: 0px 4px 6px black;
+    border-radius: 10px;
+
+    background-image: url("https://wallpaperbat.com/img/1812677-monkey-d-luffy-gear-5.jpg");
+    background-repeat: no-repeat;
+    background-position: top;
+    background-size: cover;
+}

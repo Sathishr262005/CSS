@@ -1,0 +1,33 @@
+/*section{
+    display: flex;
+
+}
+
+h1{
+    background-color: rosybrown;
+    width: 300px;
+    
+}
+a{
+    background-color: gold;
+    width: 300px;
+
+}
+button{
+    width: 100px;
+    background-color: darkgrey;
+}
+*/
+div{
+    background-color:royalblue;
+    display: flex;
+    justify-content:center ;
+    gap: 200px;
+   
+}
+div > h1{
+    background-color:whitesmoke;
+    color: darkred;
+    
+   
+}

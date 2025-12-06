@@ -1,0 +1,11 @@
+header{
+    background-color: wheat;
+
+    height: 200px;
+}
+p{
+    font-size: 20PX;
+    font-weight: bold;
+    font-style: italic;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}

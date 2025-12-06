@@ -1,0 +1,48 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing:border-box;
+}
+footer{
+    background-color: white;
+    height: 100vh;
+    display: flex;
+    align-items: end;
+
+}
+footer>section{
+    background-color:black;
+    padding: 70px;
+    width: 100%;
+    
+}
+footer > section> .top{
+    display: flex;
+    justify-content: space-evenly;
+
+}
+footer > section >.top>ul{
+    list-style-type: none;
+
+}
+.kfc{
+    width: 80px;
+    height: 80px;
+}
+.play{
+    width: 140px;
+    height: 50px;
+}
+footer>section>.top>ul>h4{
+    color: whitesmoke;
+}
+footer>section>.top>ul>li>a{
+    color: whitesmoke;
+    text-decoration:none;
+    margin-top: 10px;
+    display: block;
+}
+footer>section>.top>ul>li> #map{
+    text-decoration: underline;
+    margin-top: 0;
+}

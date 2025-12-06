@@ -1,0 +1,83 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.outer{
+    height: 100vh;
+    background-color:white;
+
+    display: grid;
+    grid-template-rows: 80px calc(100vh - 160px) 80px;
+    grid-auto-columns: 50%;
+}
+.outer>.nav{
+    border: none;
+    
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.outer>.nav{
+    background-color: skyblue;
+    grid-column: span 2;
+}
+.outer>.nav>h2{
+    text-transform: uppercase;
+    text-shadow: 2px 3px 2px black;
+}
+.outer>.nav>ul{
+    display: flex;
+    gap: 25px;
+    text-transform: uppercase;
+    font-weight: bold;
+    font-size: 20px;
+    text-shadow: 2px 3px 4px black;
+}
+.outer>.nav>ul>li{
+    display: block;
+    cursor: pointer;
+}
+.outer>.left{
+    background-color: black;
+    background-image: url("https://www.eleapsoftware.com/wp-content/uploads/2020/09/pcskills.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position:top ;
+}
+.outer>.right{
+    display: flex;
+    flex-direction: column;
+    padding: 80px;
+}
+.outer>.right>h2{
+    letter-spacing: 1.3px;
+    text-transform: capitalize;
+    font-size: 28px;
+    margin-bottom: 30px;
+}
+.outer>.right>p{
+    word-spacing: 1.5px;
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+.outer>.right>button{
+    margin: auto;
+    width: 80px;
+    height: 25px;
+    border-radius: 10px;
+    border: none;
+    background-color: skyblue;
+    cursor: pointer;
+}
+.outer>.right>button:hover{
+    background-color: black;
+    color: white;
+}
+.outer>.footer{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    grid-column: span 2;
+    background-color: skyblue;
+}

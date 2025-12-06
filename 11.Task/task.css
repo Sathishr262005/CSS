@@ -1,0 +1,27 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.outer{
+    background: linear-gradient(black,darkgray,gray, white);
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    overflow: auto;
+}
+.outer>.box>img{
+    height: 100px;
+    width: 100px;
+    border-radius: 10px;
+
+    cursor: pointer;
+    transition: all 0.2s ease-in;
+
+}
+.outer>.box>img:hover{
+    transform: scale(1.2);
+    box-shadow: 0px 4px 5px black;
+
+}

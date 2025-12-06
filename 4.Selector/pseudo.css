@@ -1,0 +1,119 @@
+header{
+    background-color:lightpink;
+    height: 200px;
+}
+.card{
+    height: 100px;
+    width:150px;
+    background-color:gainsboro;
+}
+header > h1{
+    color:rgb(158, 8, 8);
+    text-align: center;
+    text-transform: capitalize;
+}
+.card > h1{
+    color: darkblue;
+}
+header > #para{
+    color: blueviolet;
+}
+
+.card1{
+    height: 400px;
+    width: 500px;
+    background-color:red;
+}
+.card1 > .box{
+    height: 300px;
+    width: 400px;
+    background-color: yellow;
+}
+.card1   > .box > .container{
+    height: 200px;
+    width:300px;
+    background-color: rgb(0, 247, 0);
+}
+main > button:hover{
+    background-color: greenyellow;
+
+}
+main > button:active{
+    background-color:yellow;
+    color: black;
+    font-weight: 500px;
+}
+main > ol >li:nth-child(2n){
+    background-color: red;
+}
+main > ol >li:nth-child(2n+1){
+    background-color: greenyellow;
+}
+section > h1:nth-child(1){
+    background-color: red;
+}
+section > h2:nth-child(2){
+    background-color:yellow;
+}
+section > p:nth-child(3){
+    background-color:greenyellow;
+}
+section > h1:nth-child(4){
+    background-color: black;
+    color: white;
+}
+section > h2:nth-child(5){
+    background-color: violet;
+}
+section > div > button:nth-child(1){
+    background-color:blue;
+    font-size: x-large;
+}
+.con > h1{
+    text-align: center;
+    text-transform: capitalize;
+   
+
+}
+.con >p::first-letter{
+    font-size: 60px;
+    color: red;
+}
+.con > p{
+    font-size: 18px;
+    text-align: justify;
+}
+.con >h1::before{
+    content: "***";
+    color: cyan;
+}
+.con >h1::after{
+    content: "!!!!";
+    color: blue;
+}
+.con > p::first-line{
+    background-color: bisque;
+}
+.con > p::selection{
+    background-color: darkgrey;
+    color: green;
+}
+
+.con > ul >li::marker{
+    color: green;
+}
+
+.con > ul >li:nth-child(2n+1)::marker{
+    color:red;
+}
+
+.con > ul >li:nth-child(2n)::marker{
+    color:blue;
+}
+
+
+
+form > input[type="text"]
+{
+    background-color: chocolate;
+}

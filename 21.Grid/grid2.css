@@ -1,0 +1,109 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.outer{
+    height: 100vh;
+    background: linear-gradient(red,black);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.outer>.inner{
+    height: 80%;
+    width: 80%;
+    
+    
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 120px;
+    gap: 20px;
+
+}
+.outer>h3{
+    text-transform: capitalize;
+    font-size: 26px;
+    font-weight: bold;
+    margin-bottom: 10px;
+
+}
+.inner>#box{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border-radius: 15px;
+}
+.inner>#box>h1{
+    color: white;
+}
+.inner>.box1{
+    grid-row: span 2;
+    
+
+    background-image:url("https://images.hdqwalls.com/download/landscape-alpine-mountains-landscape-5k-1k-3840x2160.jpg") ;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+}
+.inner>.box4{
+    grid-column: span 2;
+    background-color: blue;
+
+    background-image: url("https://wallpaperaccess.com/full/428690.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.inner>.box2{
+    background-color: blueviolet;
+    background-image: url("https://wallpapers.com/images/hd/sea-background-ptb91msqnmiaoj0g.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    animation: up_down 2s ease-in-out infinite;
+
+}
+.inner>.box3{
+
+    background-color:brown;
+
+    background-image: url("https://ap.rdcpix.com/b6d7a069a0371067f8461562d0d2e434l-m985239889rd-w960_h720.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.inner>.box5{
+    background-color:gold;
+
+    background-image: url("https://jooinn.com/images/ocean-1.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.inner>.box6{
+    background-color: darkgray;
+
+    background-image: url("https://wallpaperaccess.com/full/3094118.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.inner>.box7{
+    background-color: lime;
+
+    background-image: url("https://wallpapercave.com/wp/wp2452338.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+@keyframes up_down {
+    0%,100%{
+        transform: translateY(0);
+
+    }
+    50%{
+        transform: translateY(-15px);
+    }
+}
